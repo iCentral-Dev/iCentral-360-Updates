@@ -4,15 +4,15 @@
     <title>iCentral 360° Comercial B2B</title>
     <link>https://updates.icentral.com.mx/b2b/appcast.xml</link>
     <item>
-      <title>iCentral 360° Comercial B2B 1.41.0</title>
-      <description sparkle:format="plain-text">Al abrir una empresa, consulta su estado de cuenta y el resumen de servicios contratados. Desde ahí puedes revisar sus facturas, pagos o servicios.
+      <title>iCentral 360° Comercial B2B 1.42.0</title>
+      <description sparkle:format="plain-text">Crea una oportunidad desde una ficha con secciones para la cuenta, la sede, el servicio y el seguimiento. Puedes regresar a una sección para corregir datos antes de guardar.
 
-Selecciona una sede para ver qué servicios tiene y dónde se ubica. Amplía el mapa para consultar la red de cobertura. Si la sede sólo tiene una dirección, la ficha muestra esa dirección e indica que faltan las coordenadas.</description>
-      <pubDate>Wed, 02 Dec 2026 07:15:47 GMT</pubDate>
-      <sparkle:version>134</sparkle:version>
-      <sparkle:shortVersionString>1.41.0</sparkle:shortVersionString>
+Busca una instalación de UISP o una sede del ERP por dirección. Para una ubicación nueva, coloca el pin y consulta en el mapa la cobertura publicada y la distancia a la referencia de red más cercana.</description>
+      <pubDate>Wed, 02 Dec 2026 11:29:55 GMT</pubDate>
+      <sparkle:version>135</sparkle:version>
+      <sparkle:shortVersionString>1.42.0</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>13.0.0</sparkle:minimumSystemVersion>
-      <enclosure url="https://raw.githubusercontent.com/iCentral-Dev/iCentral-360-Updates/c9c8b278a4a550e8dd2cc5611dfb04a25c82e1bd/b2b/downloads/iCentral-360-B2B-1.41.0-134-491e10a37692b61b8ca3994bf14817f50df67ab0fe98b7c3b0d602aa0724e1d3.zip" length="54708385" type="application/octet-stream" sparkle:edSignature="xPPkxPRDvFjv9wC4h71BoM4gJO+VJIsr7zBzdJd3yHCphyBOCo2S2u2MlXdBuyE5a61eAL7BUKkp9bVZ7S3WDA==" icentral:sha256="491e10a37692b61b8ca3994bf14817f50df67ab0fe98b7c3b0d602aa0724e1d3" />
+      <enclosure url="https://raw.githubusercontent.com/iCentral-Dev/iCentral-360-Updates/1caf43c672d6535ae2f1b61f8368803c83f577ad/b2b/downloads/iCentral-360-B2B-1.42.0-135-d685e8eb3f2b97565c9d051fd023a62fc7a3931725c712dc38eb1f054c67feb0.zip" length="54769174" type="application/octet-stream" sparkle:edSignature="7WEPzudW9bBUvcS0PJveUZf2rdREcU/WTparW7UAdKBzw2fMH5qYadHknu9r7s3uM9rduO980cYRgJgpc7bACw==" icentral:sha256="d685e8eb3f2b97565c9d051fd023a62fc7a3931725c712dc38eb1f054c67feb0" />
     </item>
   </channel>
 </rss>
