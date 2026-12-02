@@ -4,15 +4,13 @@
     <title>iCentral 360° Comercial B2B</title>
     <link>https://updates.icentral.com.mx/b2b/appcast.xml</link>
     <item>
-      <title>iCentral 360° Comercial B2B 1.44.0</title>
-      <description sparkle:format="plain-text">Consulta los responsables de compra por sede y oportunidad. Abre la cartera por empresa y guarda vistas del equipo o privadas.
-
-Vincula tu cuenta de Google Workspace para consultar el correo de la oportunidad, programar el próximo paso y trabajar con archivos de Drive.</description>
-      <pubDate>Wed, 02 Dec 2026 18:14:02 GMT</pubDate>
-      <sparkle:version>138</sparkle:version>
-      <sparkle:shortVersionString>1.44.0</sparkle:shortVersionString>
+      <title>iCentral 360° Comercial B2B 1.44.1</title>
+      <description sparkle:format="plain-text">Configura tu cuenta de Google Workspace desde 360° B2B. Al volver del ERP, la aplicación comprueba tu conexión con Gmail, Calendar y Drive.</description>
+      <pubDate>Wed, 02 Dec 2026 20:15:38 GMT</pubDate>
+      <sparkle:version>139</sparkle:version>
+      <sparkle:shortVersionString>1.44.1</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>13.0.0</sparkle:minimumSystemVersion>
-      <enclosure url="https://raw.githubusercontent.com/iCentral-Dev/iCentral-360-Updates/c5c7ad7e8f2828204a50922ea4fb72c4151d3cf2/b2b/downloads/iCentral-360-B2B-1.44.0-138-c22c8a22c5f17b01192de6b02d62a0ee7f37d6c776ce549b7983656fa8e7b2db.zip" length="55093628" type="application/octet-stream" sparkle:edSignature="P5HW+DvgyZ5Hq2oAmhRcn5EDg3XAdbtaqYKXqaaar0MxXCJ1XrIn5T484fQx/meq6JX8PqTeLndc0qo5SstRDg==" icentral:sha256="c22c8a22c5f17b01192de6b02d62a0ee7f37d6c776ce549b7983656fa8e7b2db" />
+      <enclosure url="https://raw.githubusercontent.com/iCentral-Dev/iCentral-360-Updates/0de387ce28668a8bc8313e84136d2b61a6952e82/b2b/downloads/iCentral-360-B2B-1.44.1-139-12ef8ad62f91e0f24a91658b0dee0c7805f3379b5a0aa1b4ccb3a63933b38af9.zip" length="55092814" type="application/octet-stream" sparkle:edSignature="SJmTY5TN2T7s16yST7XpxtJgsXab7/MGHxTWwHL8silG8ize2KuwpjWY/xHB94pL8L0YZEIedzc21vOLWpBuAQ==" icentral:sha256="12ef8ad62f91e0f24a91658b0dee0c7805f3379b5a0aa1b4ccb3a63933b38af9" />
     </item>
   </channel>
 </rss>
