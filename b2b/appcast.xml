@@ -4,13 +4,13 @@
     <title>iCentral 360° Comercial B2B</title>
     <link>https://updates.icentral.com.mx/b2b/appcast.xml</link>
     <item>
-      <title>iCentral 360° Comercial B2B 1.44.1</title>
-      <description sparkle:format="plain-text">Configura tu cuenta de Google Workspace desde 360° B2B. Al volver del ERP, la aplicación comprueba tu conexión con Gmail, Calendar y Drive.</description>
-      <pubDate>Wed, 02 Dec 2026 20:15:38 GMT</pubDate>
-      <sparkle:version>139</sparkle:version>
-      <sparkle:shortVersionString>1.44.1</sparkle:shortVersionString>
+      <title>iCentral 360° Comercial B2B 1.45.0</title>
+      <description sparkle:format="plain-text">Trabaja desde tu buzón y calendario personales en Google Workspace. Consulta conversaciones y adjuntos, redacta y responde correos, y programa tus reuniones sin salir de 360° B2B.</description>
+      <pubDate>Wed, 02 Dec 2026 22:24:18 GMT</pubDate>
+      <sparkle:version>140</sparkle:version>
+      <sparkle:shortVersionString>1.45.0</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>13.0.0</sparkle:minimumSystemVersion>
-      <enclosure url="https://raw.githubusercontent.com/iCentral-Dev/iCentral-360-Updates/0de387ce28668a8bc8313e84136d2b61a6952e82/b2b/downloads/iCentral-360-B2B-1.44.1-139-12ef8ad62f91e0f24a91658b0dee0c7805f3379b5a0aa1b4ccb3a63933b38af9.zip" length="55092814" type="application/octet-stream" sparkle:edSignature="SJmTY5TN2T7s16yST7XpxtJgsXab7/MGHxTWwHL8silG8ize2KuwpjWY/xHB94pL8L0YZEIedzc21vOLWpBuAQ==" icentral:sha256="12ef8ad62f91e0f24a91658b0dee0c7805f3379b5a0aa1b4ccb3a63933b38af9" />
+      <enclosure url="https://raw.githubusercontent.com/iCentral-Dev/iCentral-360-Updates/d42baef801ef1cde08a267b8db454c58f147bdb3/b2b/downloads/iCentral-360-B2B-1.45.0-140-e85d3e2e1196e44881d7f983856a01999a862cb2d4ef660b21ad004c8b307592.zip" length="55439787" type="application/octet-stream" sparkle:edSignature="3pzdoBLu9eaw0wepeXHMfUH232V2SOlhruMnfwj4SaXGN+/wGM1+l5gQ5P5IBMO9dUMLraeI/N/GmeU8ZPZ7Bw==" icentral:sha256="e85d3e2e1196e44881d7f983856a01999a862cb2d4ef660b21ad004c8b307592" />
     </item>
   </channel>
 </rss>
