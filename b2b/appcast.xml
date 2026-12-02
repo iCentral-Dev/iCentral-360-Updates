@@ -4,15 +4,17 @@
     <title>iCentral 360° Comercial B2B</title>
     <link>https://updates.icentral.com.mx/b2b/appcast.xml</link>
     <item>
-      <title>iCentral 360° Comercial B2B 1.42.1</title>
-      <description sparkle:format="plain-text">Puedes recordar tus credenciales del ERP en el llavero de esta Mac y abrir Comercial B2B con tu cuenta guardada.
+      <title>iCentral 360° Comercial B2B 1.43.0</title>
+      <description sparkle:format="plain-text">Captura un prospecto o pega una lista de Excel. Revisa los duplicados antes de guardar y organiza los próximos pasos de tu cartera y del equipo.
 
-En una Mac con Touch ID configurado, puedes proteger el acceso guardado con tu huella. También puedes cambiar de cuenta u olvidar las credenciales desde el inicio de sesión.</description>
-      <pubDate>Wed, 02 Dec 2026 12:08:37 GMT</pubDate>
-      <sparkle:version>136</sparkle:version>
-      <sparkle:shortVersionString>1.42.1</sparkle:shortVersionString>
+Convierte el prospecto en oportunidad desde su ficha. Registra cambios a la cotización, el cierre ganado o perdido y la entrega a Operaciones.
+
+Comercial B2B estrena el ícono negro de iCentral.</description>
+      <pubDate>Wed, 02 Dec 2026 13:36:31 GMT</pubDate>
+      <sparkle:version>137</sparkle:version>
+      <sparkle:shortVersionString>1.43.0</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>13.0.0</sparkle:minimumSystemVersion>
-      <enclosure url="https://raw.githubusercontent.com/iCentral-Dev/iCentral-360-Updates/917d03d0939b7e48a185a23bb70bb88fd8680127/b2b/downloads/iCentral-360-B2B-1.42.1-136-93dec4fef855bfadb519263022fe829617c76ccbdc8f8f9d7f436b20d6ab9375.zip" length="54821688" type="application/octet-stream" sparkle:edSignature="coiTACkno3e2Y1HSP71prE6Wx346kzYUkA0f9i8F8CDUcdFMbpwguGizYBWPJN7W0AgDnCkI5l18c2X/yZaiDg==" icentral:sha256="93dec4fef855bfadb519263022fe829617c76ccbdc8f8f9d7f436b20d6ab9375" />
+      <enclosure url="https://raw.githubusercontent.com/iCentral-Dev/iCentral-360-Updates/30fb13202ac9c7107cc806b125a605cc49e34fbc/b2b/downloads/iCentral-360-B2B-1.43.0-137-d2a82109111cd5fe6a83243ae4f65c898cf8897af7e382ac38b56a31cd49f091.zip" length="54850410" type="application/octet-stream" sparkle:edSignature="fISThllBkCzOLcwsQnjf+nTK3c9ROOC/dqeKdNktY98gSBhiqrnYQZcDt3nE8kMCkXz8hcdeVU0YbKyh1an5Cg==" icentral:sha256="d2a82109111cd5fe6a83243ae4f65c898cf8897af7e382ac38b56a31cd49f091" />
     </item>
   </channel>
 </rss>
