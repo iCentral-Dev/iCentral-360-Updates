@@ -1,0 +1,15 @@
+<?xml version='1.0' encoding='utf-8'?>
+<rss xmlns:icentral="https://updates.icentral.com.mx/ns" xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" version="2.0">
+  <channel>
+    <title>iCentral 360° Comercial B2B</title>
+    <link>https://updates.icentral.com.mx/b2b/appcast.xml</link>
+    <item>
+      <title>iCentral 360° Comercial B2B 1.39.0</title>
+      <pubDate>Wed, 02 Dec 2026 00:18:28 GMT</pubDate>
+      <sparkle:version>132</sparkle:version>
+      <sparkle:shortVersionString>1.39.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>13.0.0</sparkle:minimumSystemVersion>
+      <enclosure url="https://raw.githubusercontent.com/iCentral-Dev/iCentral-360-Updates/ebb8af5a26324d91f999f215338a996dbd0b7085/b2b/downloads/iCentral-360-B2B-1.39.0-132-f2d8db847f159a1adc84a321e926c477492da5457c5aa15b95d95b66ff0fc479.zip" length="54198610" type="application/octet-stream" sparkle:edSignature="sglTijjmEZTrDMwZTqMuky4myzpWyZ5gIOPh63Wl2W3smCIdcfKRshNdJhO/SlOwR8jH7bNZYYawSl7x1XodAg==" icentral:sha256="f2d8db847f159a1adc84a321e926c477492da5457c5aa15b95d95b66ff0fc479" />
+    </item>
+  </channel>
+</rss>
