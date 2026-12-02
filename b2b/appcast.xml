@@ -4,12 +4,15 @@
     <title>iCentral 360° Comercial B2B</title>
     <link>https://updates.icentral.com.mx/b2b/appcast.xml</link>
     <item>
-      <title>iCentral 360° Comercial B2B 1.40.0</title>
-      <pubDate>Wed, 02 Dec 2026 06:19:47 GMT</pubDate>
-      <sparkle:version>133</sparkle:version>
-      <sparkle:shortVersionString>1.40.0</sparkle:shortVersionString>
+      <title>iCentral 360° Comercial B2B 1.41.0</title>
+      <description sparkle:format="plain-text">Al abrir una empresa, consulta su estado de cuenta y el resumen de servicios contratados. Desde ahí puedes revisar sus facturas, pagos o servicios.
+
+Selecciona una sede para ver qué servicios tiene y dónde se ubica. Amplía el mapa para consultar la red de cobertura. Si la sede sólo tiene una dirección, la ficha muestra esa dirección e indica que faltan las coordenadas.</description>
+      <pubDate>Wed, 02 Dec 2026 07:15:47 GMT</pubDate>
+      <sparkle:version>134</sparkle:version>
+      <sparkle:shortVersionString>1.41.0</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>13.0.0</sparkle:minimumSystemVersion>
-      <enclosure url="https://raw.githubusercontent.com/iCentral-Dev/iCentral-360-Updates/c2e3e28a825786e88885d289bc8aea0c22615e31/b2b/downloads/iCentral-360-B2B-1.40.0-133-db75c24494c99ac70bf207b66db51e8fd8292ce308a48f25508b14a2c3e04a42.zip" length="54436495" type="application/octet-stream" sparkle:edSignature="dDSG40+k80J5fIZCLWKIjLyJ2fy3zCc12pNJ65UHNuVs9nL/m263G7naLHhBKZ3Y59EHEShqiWPmpSsDdLEbCg==" icentral:sha256="db75c24494c99ac70bf207b66db51e8fd8292ce308a48f25508b14a2c3e04a42" />
+      <enclosure url="https://raw.githubusercontent.com/iCentral-Dev/iCentral-360-Updates/c9c8b278a4a550e8dd2cc5611dfb04a25c82e1bd/b2b/downloads/iCentral-360-B2B-1.41.0-134-491e10a37692b61b8ca3994bf14817f50df67ab0fe98b7c3b0d602aa0724e1d3.zip" length="54708385" type="application/octet-stream" sparkle:edSignature="xPPkxPRDvFjv9wC4h71BoM4gJO+VJIsr7zBzdJd3yHCphyBOCo2S2u2MlXdBuyE5a61eAL7BUKkp9bVZ7S3WDA==" icentral:sha256="491e10a37692b61b8ca3994bf14817f50df67ab0fe98b7c3b0d602aa0724e1d3" />
     </item>
   </channel>
 </rss>
