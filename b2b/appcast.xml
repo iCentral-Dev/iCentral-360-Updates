@@ -4,13 +4,13 @@
     <title>iCentral 360° Comercial B2B</title>
     <link>https://updates.icentral.com.mx/b2b/appcast.xml</link>
     <item>
-      <title>iCentral 360° Comercial B2B 1.45.0</title>
-      <description sparkle:format="plain-text">Trabaja desde tu buzón y calendario personales en Google Workspace. Consulta conversaciones y adjuntos, redacta y responde correos, y programa tus reuniones sin salir de 360° B2B.</description>
-      <pubDate>Wed, 02 Dec 2026 22:24:18 GMT</pubDate>
-      <sparkle:version>140</sparkle:version>
-      <sparkle:shortVersionString>1.45.0</sparkle:shortVersionString>
+      <title>iCentral 360° Comercial B2B 1.46.0</title>
+      <description sparkle:format="plain-text">Explora Mi unidad y Compartido conmigo desde la nueva pestaña Drive. Busca archivos, sube documentos a la carpeta elegida y vincúlalos a tus oportunidades comerciales.</description>
+      <pubDate>Thu, 03 Dec 2026 01:05:59 GMT</pubDate>
+      <sparkle:version>141</sparkle:version>
+      <sparkle:shortVersionString>1.46.0</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>13.0.0</sparkle:minimumSystemVersion>
-      <enclosure url="https://raw.githubusercontent.com/iCentral-Dev/iCentral-360-Updates/d42baef801ef1cde08a267b8db454c58f147bdb3/b2b/downloads/iCentral-360-B2B-1.45.0-140-e85d3e2e1196e44881d7f983856a01999a862cb2d4ef660b21ad004c8b307592.zip" length="55439787" type="application/octet-stream" sparkle:edSignature="3pzdoBLu9eaw0wepeXHMfUH232V2SOlhruMnfwj4SaXGN+/wGM1+l5gQ5P5IBMO9dUMLraeI/N/GmeU8ZPZ7Bw==" icentral:sha256="e85d3e2e1196e44881d7f983856a01999a862cb2d4ef660b21ad004c8b307592" />
+      <enclosure url="https://raw.githubusercontent.com/iCentral-Dev/iCentral-360-Updates/4b7a257bf542b3dbecd7ae77e03ae143daecbb6c/b2b/downloads/iCentral-360-B2B-1.46.0-141-4b7fcdec805a2c417a620d206393b8e361ae3da91beffdbebabf17668c51553c.zip" length="55492322" type="application/octet-stream" sparkle:edSignature="xNBsDDg7O0K/jywXFKfd9yei8O5uGGTye1WdTv0lDj/xJydBrS6lpB6znE6PUIhz0d6LWmXnWlHyoyjahU+fDQ==" icentral:sha256="4b7fcdec805a2c417a620d206393b8e361ae3da91beffdbebabf17668c51553c" />
     </item>
   </channel>
 </rss>
