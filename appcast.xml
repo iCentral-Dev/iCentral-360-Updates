@@ -6,15 +6,15 @@
     <description>Actualizaciones estables de iCentral 360° para macOS.</description>
     <language>es-mx</language>
     <item>
-      <title>iCentral 360° 1.38.0</title>
-      <pubDate>Thu, 26 Nov 2026 19:10:50 +0000</pubDate>
-      <sparkle:version>128</sparkle:version>
-      <sparkle:shortVersionString>1.38.0</sparkle:shortVersionString>
+      <title>iCentral 360° 1.38.1</title>
+      <pubDate>Thu, 03 Dec 2026 23:24:02 +0000</pubDate>
+      <sparkle:version>129</sparkle:version>
+      <sparkle:shortVersionString>1.38.1</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>11.0</sparkle:minimumSystemVersion>
-      <enclosure url="https://github.com/iCentral-Dev/iCentral-360-Updates/releases/download/v1.38.0-128/iCentral-360-1.38.0-128-universal.zip"
-        length="59173231"
+      <enclosure url="https://github.com/iCentral-Dev/iCentral-360-Updates/releases/download/v1.38.1-129/iCentral-360-1.38.1-129-universal.zip"
+        length="60842043"
         type="application/octet-stream"
-        sparkle:edSignature="lA0BFLNhC2NZyAS3O7bl4VDoFq7G6n3gkr5torluchktBaAgXi2sJT5j3O65Nc9e+2mZsF2V/VXasqiQLxF/AQ==" />
+        sparkle:edSignature="MFneCKPpJrvQJIt7WETB+acNB0xncjlx2h7OI6lDXnEquzc3Ih8rB2NTbPKQwVLZnrUuV6pzXwZVdd2GwlhQDA==" />
     </item>
   </channel>
 </rss>
