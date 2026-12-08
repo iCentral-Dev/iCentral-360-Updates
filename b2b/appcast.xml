@@ -1,16 +1,16 @@
 <?xml version='1.0' encoding='utf-8'?>
 <rss xmlns:icentral="https://updates.icentral.com.mx/ns" xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" version="2.0">
   <channel>
-    <title>iCentral 360° Comercial B2B</title>
+    <title>101 Networks · Comercial B2B</title>
     <link>https://updates.icentral.com.mx/b2b/appcast.xml</link>
     <item>
-      <title>iCentral 360° Comercial B2B 1.46.0</title>
-      <description sparkle:format="plain-text">Explora Mi unidad y Compartido conmigo desde la nueva pestaña Drive. Busca archivos, sube documentos a la carpeta elegida y vincúlalos a tus oportunidades comerciales.</description>
-      <pubDate>Thu, 03 Dec 2026 01:05:59 GMT</pubDate>
-      <sparkle:version>141</sparkle:version>
-      <sparkle:shortVersionString>1.46.0</sparkle:shortVersionString>
+      <title>101 Networks · Comercial B2B 1.47.0</title>
+      <description sparkle:format="plain-text">Mensajería de 101 Networks. Usa tu perfil personal para atender conversaciones, transferirlas al equipo B2B, enviar plantillas aprobadas y trabajar con borradores asistidos por IA.</description>
+      <pubDate>Tue, 08 Dec 2026 02:45:52 GMT</pubDate>
+      <sparkle:version>142</sparkle:version>
+      <sparkle:shortVersionString>1.47.0</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>13.0.0</sparkle:minimumSystemVersion>
-      <enclosure url="https://raw.githubusercontent.com/iCentral-Dev/iCentral-360-Updates/4b7a257bf542b3dbecd7ae77e03ae143daecbb6c/b2b/downloads/iCentral-360-B2B-1.46.0-141-4b7fcdec805a2c417a620d206393b8e361ae3da91beffdbebabf17668c51553c.zip" length="55492322" type="application/octet-stream" sparkle:edSignature="xNBsDDg7O0K/jywXFKfd9yei8O5uGGTye1WdTv0lDj/xJydBrS6lpB6znE6PUIhz0d6LWmXnWlHyoyjahU+fDQ==" icentral:sha256="4b7fcdec805a2c417a620d206393b8e361ae3da91beffdbebabf17668c51553c" />
+      <enclosure url="https://raw.githubusercontent.com/iCentral-Dev/iCentral-360-Updates/cf00d8a81f7f443b319d23bacdc92e0bc99b62fe/b2b/downloads/iCentral-360-B2B-1.47.0-142-870e6cf7ea692bfde2e023c0e954832b88425a137b1830f9cb9f9516ef727637.zip" length="55574491" type="application/octet-stream" sparkle:edSignature="gDY2q10z/2SdHZIZuscFDLC5M3ijV/I3Pzkv4AktdSSHsIwa7md1X41xqsajghuAlY+TwsN9PgcK2Hda8OFIDg==" icentral:sha256="870e6cf7ea692bfde2e023c0e954832b88425a137b1830f9cb9f9516ef727637" />
     </item>
   </channel>
 </rss>
