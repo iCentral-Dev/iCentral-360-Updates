@@ -4,15 +4,15 @@
     <title>101 Networks · Comercial B2B</title>
     <link>https://updates.icentral.com.mx/b2b/appcast.xml</link>
     <item>
-      <title>101 Networks · Comercial B2B 1.48.0</title>
-      <description sparkle:format="plain-text">Administra Gmail y tus cuentas IMAP/SMTP en una bandeja unificada o por separado.
+      <title>101 Networks · Comercial B2B 1.48.1</title>
+      <description sparkle:format="plain-text">El lector de correo presenta HTML, imágenes y adjuntos, con más espacio para el mensaje y controles para responder a todos y reenviar.
 
-El calendario abre de 08:00 a 17:00. Ajusta las horas visibles con el trackpad, desde 3 horas hasta el día completo. Explora Drive como lista o mosaico.</description>
-      <pubDate>Tue, 08 Dec 2026 15:19:17 GMT</pubDate>
-      <sparkle:version>144</sparkle:version>
-      <sparkle:shortVersionString>1.48.0</sparkle:shortVersionString>
+Mantén presionadas las iniciales para seleccionar en lote. La lectura actualiza el estado en la lista sin recargar la bandeja.</description>
+      <pubDate>Tue, 08 Dec 2026 17:21:11 GMT</pubDate>
+      <sparkle:version>145</sparkle:version>
+      <sparkle:shortVersionString>1.48.1</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>13.0.0</sparkle:minimumSystemVersion>
-      <enclosure url="https://raw.githubusercontent.com/iCentral-Dev/iCentral-360-Updates/5af2980852135e91b2343206021e974e5c2e4d57/b2b/downloads/iCentral-360-B2B-1.48.0-144-c79d93f93891ff606f7575ec5750335666998da4f1801b13abf9747090c8b0f1.zip" length="55521129" type="application/octet-stream" sparkle:edSignature="yTvjE7zJMZ02hxs67vg9d+ESievpsza7aIM7/ICCM/CAgB3PX6ha3Mnvh2FsNL6ceigc/5W1LAJv8S2tHeYnBA==" icentral:sha256="c79d93f93891ff606f7575ec5750335666998da4f1801b13abf9747090c8b0f1" />
+      <enclosure url="https://raw.githubusercontent.com/iCentral-Dev/iCentral-360-Updates/e573571dbe8a0a2ebb2ba00406c2bf7ea2b75e8d/b2b/downloads/iCentral-360-B2B-1.48.1-145-2d205575e8fe72d157db5ff5b13ec2fa81bb40deb4bc3adf26b6b865a4e27451.zip" length="56063176" type="application/octet-stream" sparkle:edSignature="ExCIGt9vXB++qvx/jRLMi9TyPaAP2akKbPnoslnQVGEJWAdT3IEFHuP5bZPQZCeJZEU70rPceJ+1drNy+/TdBg==" icentral:sha256="2d205575e8fe72d157db5ff5b13ec2fa81bb40deb4bc3adf26b6b865a4e27451" />
     </item>
   </channel>
 </rss>
