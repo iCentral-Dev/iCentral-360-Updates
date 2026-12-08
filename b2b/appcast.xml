@@ -4,15 +4,15 @@
     <title>101 Networks · Comercial B2B</title>
     <link>https://updates.icentral.com.mx/b2b/appcast.xml</link>
     <item>
-      <title>101 Networks · Comercial B2B 1.47.1</title>
-      <description sparkle:format="plain-text">La barra lateral acompaña a la cartera, las oportunidades, Google Workspace y Mensajería. Cada sección conserva su lugar al cambiar de módulo.
+      <title>101 Networks · Comercial B2B 1.48.0</title>
+      <description sparkle:format="plain-text">Administra Gmail y tus cuentas IMAP/SMTP en una bandeja unificada o por separado.
 
-La bandeja de 101 Networks muestra cuántas conversaciones abiertas tienen mensajes nuevos. Al leer un chat se actualizan los avisos de la fila y del menú.</description>
-      <pubDate>Tue, 08 Dec 2026 13:31:03 GMT</pubDate>
-      <sparkle:version>143</sparkle:version>
-      <sparkle:shortVersionString>1.47.1</sparkle:shortVersionString>
+El calendario abre de 08:00 a 17:00. Ajusta las horas visibles con el trackpad, desde 3 horas hasta el día completo. Explora Drive como lista o mosaico.</description>
+      <pubDate>Tue, 08 Dec 2026 15:19:17 GMT</pubDate>
+      <sparkle:version>144</sparkle:version>
+      <sparkle:shortVersionString>1.48.0</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>13.0.0</sparkle:minimumSystemVersion>
-      <enclosure url="https://raw.githubusercontent.com/iCentral-Dev/iCentral-360-Updates/25782c90a6a4e440af4efd9351d0386e1150754c/b2b/downloads/iCentral-360-B2B-1.47.1-143-9925d5f4156dfd17d085f2971d56be02a0ac9e1bc927f75b4d53abd2c4373dbb.zip" length="55593676" type="application/octet-stream" sparkle:edSignature="GpKf+jr5gAt5qc8tjJFEWcmrRLMFApmeUfZgN20HlH3Ga+ArAXLA5MYeZ2Fy5ETqyVaEGXY7yzIShJ9U0DpVAQ==" icentral:sha256="9925d5f4156dfd17d085f2971d56be02a0ac9e1bc927f75b4d53abd2c4373dbb" />
+      <enclosure url="https://raw.githubusercontent.com/iCentral-Dev/iCentral-360-Updates/5af2980852135e91b2343206021e974e5c2e4d57/b2b/downloads/iCentral-360-B2B-1.48.0-144-c79d93f93891ff606f7575ec5750335666998da4f1801b13abf9747090c8b0f1.zip" length="55521129" type="application/octet-stream" sparkle:edSignature="yTvjE7zJMZ02hxs67vg9d+ESievpsza7aIM7/ICCM/CAgB3PX6ha3Mnvh2FsNL6ceigc/5W1LAJv8S2tHeYnBA==" icentral:sha256="c79d93f93891ff606f7575ec5750335666998da4f1801b13abf9747090c8b0f1" />
     </item>
   </channel>
 </rss>
