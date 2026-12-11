@@ -4,19 +4,17 @@
     <title>101 Networks · Comercial B2B</title>
     <link>https://updates.icentral.com.mx/b2b/appcast.xml</link>
     <item>
-      <title>101 Networks · Comercial B2B 1.49.0</title>
-      <description sparkle:format="plain-text">Captura prospectos con los datos básicos del contacto y corrige oportunidades con historial de cambios.
+      <title>101 Networks · Comercial B2B 1.50.0</title>
+      <description sparkle:format="plain-text">Abre sin conexión las listas y mensajes consultados en Gmail e IMAP con una copia cifrada en esta Mac.
 
-Organiza tu pipeline como tablero o lista, encuentra contactos y consulta sus llamadas y seguimientos.
+Organiza varios correos de una sola vez y sincroniza los cambios pendientes al recuperar la conexión.
 
-Busca sedes por coordenadas, dirección o comercio y revisa su distancia a la red.
-
-Consulta el calendario de tu equipo y mantén abierta tu sesión durante la jornada.</description>
-      <pubDate>Thu, 10 Dec 2026 23:33:03 GMT</pubDate>
-      <sparkle:version>148</sparkle:version>
-      <sparkle:shortVersionString>1.49.0</sparkle:shortVersionString>
+Recupera tus borradores locales con destinatarios y adjuntos desde Correo.</description>
+      <pubDate>Fri, 11 Dec 2026 21:38:25 GMT</pubDate>
+      <sparkle:version>149</sparkle:version>
+      <sparkle:shortVersionString>1.50.0</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>13.0.0</sparkle:minimumSystemVersion>
-      <enclosure url="https://raw.githubusercontent.com/iCentral-Dev/iCentral-360-Updates/be574ae8d08df6c9829ed2dcf391cb56c1c294a1/b2b/downloads/iCentral-360-B2B-1.49.0-148-901d086793ad11a1bf1218baa3ba20e025a58057b8ea6fb00e1912f241cd447a.zip" length="56170131" type="application/octet-stream" sparkle:edSignature="AgLI9mYUmiv1uNP9Hr8TS8vhq4NBGuByfpll5xj3445fUFZn5xSW5UQMLk6RnkeNUsEv4vB5rAp9KIcTZJOhAw==" icentral:sha256="901d086793ad11a1bf1218baa3ba20e025a58057b8ea6fb00e1912f241cd447a" />
+      <enclosure url="https://raw.githubusercontent.com/iCentral-Dev/iCentral-360-Updates/c3b2a7c2025193f7d8a705c8039aa6c2a1abd2bd/b2b/downloads/iCentral-360-B2B-1.50.0-149-eaa410ad6177c4aed9a86d4f5b8bbcd6c396f80f58279447f7066da04d38b8a8.zip" length="56395272" type="application/octet-stream" sparkle:edSignature="ZxC68XrR66QKHQIBDwKTQezEYmQZJZfNSh4/x2xL3rwTzRB98g8h7yHJcbXOlI1AycywDV9+QT1JndehJtmSBw==" icentral:sha256="eaa410ad6177c4aed9a86d4f5b8bbcd6c396f80f58279447f7066da04d38b8a8" />
     </item>
   </channel>
 </rss>
