@@ -4,17 +4,17 @@
     <title>101 Networks · Comercial B2B</title>
     <link>https://updates.icentral.com.mx/b2b/appcast.xml</link>
     <item>
-      <title>101 Networks · Comercial B2B 1.50.0</title>
-      <description sparkle:format="plain-text">Abre sin conexión las listas y mensajes consultados en Gmail e IMAP con una copia cifrada en esta Mac.
+      <title>101 Networks · Comercial B2B 1.50.1</title>
+      <description sparkle:format="plain-text">Pega direcciones con nombre en Para, Cc y Cco y revisa los correos antes de confirmar.
 
-Organiza varios correos de una sola vez y sincroniza los cambios pendientes al recuperar la conexión.
+El editor permanece abierto si hay un fallo temporal al validar la cuenta.
 
-Recupera tus borradores locales con destinatarios y adjuntos desde Correo.</description>
-      <pubDate>Fri, 11 Dec 2026 21:38:25 GMT</pubDate>
-      <sparkle:version>149</sparkle:version>
-      <sparkle:shortVersionString>1.50.0</sparkle:shortVersionString>
+Si la Mac no puede guardar el borrador, puedes volver al editor o enviar sin guardar.</description>
+      <pubDate>Tue, 22 Dec 2026 00:41:08 GMT</pubDate>
+      <sparkle:version>150</sparkle:version>
+      <sparkle:shortVersionString>1.50.1</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>13.0.0</sparkle:minimumSystemVersion>
-      <enclosure url="https://raw.githubusercontent.com/iCentral-Dev/iCentral-360-Updates/c3b2a7c2025193f7d8a705c8039aa6c2a1abd2bd/b2b/downloads/iCentral-360-B2B-1.50.0-149-eaa410ad6177c4aed9a86d4f5b8bbcd6c396f80f58279447f7066da04d38b8a8.zip" length="56395272" type="application/octet-stream" sparkle:edSignature="ZxC68XrR66QKHQIBDwKTQezEYmQZJZfNSh4/x2xL3rwTzRB98g8h7yHJcbXOlI1AycywDV9+QT1JndehJtmSBw==" icentral:sha256="eaa410ad6177c4aed9a86d4f5b8bbcd6c396f80f58279447f7066da04d38b8a8" />
+      <enclosure url="https://raw.githubusercontent.com/iCentral-Dev/iCentral-360-Updates/5493f37ef97ce5f46db7568525211793de103621/b2b/downloads/iCentral-360-B2B-1.50.1-150-c13f9bcbbf5a4383376be266534d71cc9f736b4a422008ac64b248b55695f2c9.zip" length="56398682" type="application/octet-stream" sparkle:edSignature="frwA6Rr2ibZP7VOIC5lMi8dUVSbMlFNJhU0lhSQO95Q5+Bm2ywpRiP4b3yiq2qR9k+go5JA5mMyGIPeqqJ9rDQ==" icentral:sha256="c13f9bcbbf5a4383376be266534d71cc9f736b4a422008ac64b248b55695f2c9" />
     </item>
   </channel>
 </rss>
