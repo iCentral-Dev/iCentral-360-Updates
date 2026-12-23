@@ -4,15 +4,15 @@
     <title>101 Networks · Comercial B2B</title>
     <link>https://updates.icentral.com.mx/b2b/appcast.xml</link>
     <item>
-      <title>101 Networks · Comercial B2B 1.53.0</title>
-      <description sparkle:format="plain-text">Recibe avisos de actividad en Gmail e IMAP mientras 101 Networks 360° está abierta. El indicador de Workspace señala los buzones con cambios.
+      <title>101 Networks · Comercial B2B 1.54.0</title>
+      <description sparkle:format="plain-text">En Google Workspace → Correo, activa la campana para recibir avisos de Gmail e IMAP en tu Mac, incluso al salir de la aplicación.
 
-La bandeja se actualiza en segundo plano sin perder la selección ni el lugar de lectura. Si se interrumpe la conexión, se recuperan los cambios al volver.</description>
-      <pubDate>Wed, 23 Dec 2026 03:08:43 GMT</pubDate>
-      <sparkle:version>153</sparkle:version>
-      <sparkle:shortVersionString>1.53.0</sparkle:shortVersionString>
+Al pulsar el aviso se abre la bandeja de entrada. El remitente, el asunto y el contenido permanecen privados.</description>
+      <pubDate>Wed, 23 Dec 2026 04:34:33 GMT</pubDate>
+      <sparkle:version>154</sparkle:version>
+      <sparkle:shortVersionString>1.54.0</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>13.0.0</sparkle:minimumSystemVersion>
-      <enclosure url="https://raw.githubusercontent.com/iCentral-Dev/iCentral-360-Updates/4b22fd231e295fd02b440c16512d3874ac94ec1c/b2b/downloads/iCentral-360-B2B-1.53.0-153-8706c536cbee58f79d295a48a97382ed94ae623cdcae6050be56223c3218e0f6.zip" length="56538256" type="application/octet-stream" sparkle:edSignature="QvHkdadWywv9ZCR6Z7Pd9DqKVl8uUClTavm9/2NIdHQGjVOaje48UuKkTRV5WcoJ5xeqduJrjqrnyWkM3p0GDA==" icentral:sha256="8706c536cbee58f79d295a48a97382ed94ae623cdcae6050be56223c3218e0f6" />
+      <enclosure url="https://raw.githubusercontent.com/iCentral-Dev/iCentral-360-Updates/9e7d72339c1b97223e3456d60c0087bfcb393af7/b2b/downloads/iCentral-360-B2B-1.54.0-154-de7df720d2ef67410fa903a4a6619ac2526203e9f6ac6284bc9d1aed1b3d9506.zip" length="56592121" type="application/octet-stream" sparkle:edSignature="bf/2XHPdznOcQVou7VVsvu7jaebqr0VAM9RsprYuCkCdK9NQH9XMjocE+To7MqejW8r2xi4gBKyJDjO+Ti4zBw==" icentral:sha256="de7df720d2ef67410fa903a4a6619ac2526203e9f6ac6284bc9d1aed1b3d9506" />
     </item>
   </channel>
 </rss>
