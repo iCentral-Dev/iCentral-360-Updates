@@ -4,17 +4,17 @@
     <title>101 Networks · Comercial B2B</title>
     <link>https://updates.icentral.com.mx/b2b/appcast.xml</link>
     <item>
-      <title>101 Networks · Comercial B2B 1.55.0</title>
-      <description sparkle:format="plain-text">Recorre tus correos sin cambiar de página. Ajusta el ancho y la densidad, agrupa conversaciones y usa el clic derecho o arrastra mensajes entre carpetas.
+      <title>101 Networks · Comercial B2B 1.56.0</title>
+      <description sparkle:format="plain-text">Configura firmas HTML distintas por cuenta, respuesta y reenvío. Ajusta el logo y revisa el resultado en escritorio o móvil antes de enviar.
 
-Redacta varios correos a la vez con formato, tablas, imágenes, plantillas y firmas por cuenta. Encuentra destinatarios en el directorio comercial.
+Encuentra correos por contacto, fechas, tamaño o adjuntos. Guarda búsquedas, organiza carpetas y distingue clientes y contratos por color.
 
-Programa correos desde Gmail o IMAP y consulta su estado en la bandeja de salida. Puedes deshacer un envío durante el plazo elegido antes de que salga.</description>
-      <pubDate>Wed, 23 Dec 2026 22:22:46 GMT</pubDate>
-      <sparkle:version>155</sparkle:version>
-      <sparkle:shortVersionString>1.55.0</sparkle:shortVersionString>
+Prioriza conversaciones, pospón mensajes y crea reglas para el correo nuevo. Personaliza los avisos por cuenta y decide cuánto espacio usar en esta Mac.</description>
+      <pubDate>Thu, 24 Dec 2026 01:22:18 GMT</pubDate>
+      <sparkle:version>156</sparkle:version>
+      <sparkle:shortVersionString>1.56.0</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>13.0.0</sparkle:minimumSystemVersion>
-      <enclosure url="https://raw.githubusercontent.com/iCentral-Dev/iCentral-360-Updates/54be505e30fa3c5d2694b19de397f7e23b5beeb6/b2b/downloads/iCentral-360-B2B-1.55.0-155-acabdb2a61f0ae27fb2058fe3c6ad575027c238485bf53c455280aea26a0496e.zip" length="56907497" type="application/octet-stream" sparkle:edSignature="Jmw/wL18sFXLm4dxhX9/U97WXci2vcEZFKBMALVciU2iFg/R955+FP3LR4fyAUQMZB+m8rAjj7yAxZuuEUSjDQ==" icentral:sha256="acabdb2a61f0ae27fb2058fe3c6ad575027c238485bf53c455280aea26a0496e" />
+      <enclosure url="https://raw.githubusercontent.com/iCentral-Dev/iCentral-360-Updates/03f82c2f9d7e0bd85d54625a9a71dd631da48cd1/b2b/downloads/iCentral-360-B2B-1.56.0-156-d009740bb866a8b574c9f1d9a5049deff0e35796d42ebb2faceadeb7b6bb9d72.zip" length="57268212" type="application/octet-stream" sparkle:edSignature="NhsCohKmeaFfedADQ0i76pBvzh1N220fwjtEQxogT43uqIR/DgKVTx0YIn0rBWnfXzESJzpUctB7H33aeiPgDA==" icentral:sha256="d009740bb866a8b574c9f1d9a5049deff0e35796d42ebb2faceadeb7b6bb9d72" />
     </item>
   </channel>
 </rss>
