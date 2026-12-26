@@ -4,17 +4,17 @@
     <title>101 Networks · Comercial B2B</title>
     <link>https://updates.icentral.com.mx/b2b/appcast.xml</link>
     <item>
-      <title>101 Networks · Comercial B2B 1.68.0</title>
-      <description sparkle:format="plain-text">Revisa hasta 50 enlaces en una solicitud. Recorre sus ubicaciones y consulta la cobertura de cada extremo desde Prefactibilidad.
+      <title>101 Networks · Comercial B2B 1.69.0</title>
+      <description sparkle:format="plain-text">Revisa los requisitos técnicos de cada enlace y el seguimiento comercial desde Solicitudes web.
 
-Programa el seguimiento por correo o WhatsApp en las solicitudes con permiso del contacto. Revisa el próximo aviso o pausa la entrega.
+Presenta alternativas de plazo y atiende ajustes de la propuesta. Revisa el expediente y las entregas por sede.
 
-Compara el rendimiento de las campañas desde Análisis de solicitudes.</description>
-      <pubDate>Sat, 26 Dec 2026 00:43:18 GMT</pubDate>
-      <sparkle:version>168</sparkle:version>
-      <sparkle:shortVersionString>1.68.0</sparkle:shortVersionString>
+Consulta las renovaciones y la previsión de venta. Dirección puede configurar condiciones mayoristas por empresa.</description>
+      <pubDate>Sat, 26 Dec 2026 02:59:09 GMT</pubDate>
+      <sparkle:version>169</sparkle:version>
+      <sparkle:shortVersionString>1.69.0</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>13.0.0</sparkle:minimumSystemVersion>
-      <enclosure url="https://raw.githubusercontent.com/iCentral-Dev/iCentral-360-Updates/e641502e434127bae181a17b9fdbf2ded3f6f692/b2b/downloads/iCentral-360-B2B-1.68.0-168-0475b039993c3226e3d55aeb6b95626cacf9091072745363300582ffec2787fb.zip" length="59484623" type="application/octet-stream" sparkle:edSignature="azI2FEvPsF5YPVdg2GWLXL3AHVThETwuXmoIE1unRBt5O/cBF9RwbCe60hPG5yWCG3QzV2/9+86+/FnWVwPKBQ==" icentral:sha256="0475b039993c3226e3d55aeb6b95626cacf9091072745363300582ffec2787fb" />
+      <enclosure url="https://raw.githubusercontent.com/iCentral-Dev/iCentral-360-Updates/2ad1376ceeba3cd026e0687f7e61bb3d476e2fd1/b2b/downloads/iCentral-360-B2B-1.69.0-169-6e1ac1b265d3305fc988444af29d572fa7718ef77d86cd08c36c1d5140205496.zip" length="59562475" type="application/octet-stream" sparkle:edSignature="sWFF0mc3AWE/IfhucAcm4sF8LYajAopkRGCA0unSECz1NNJX7TXDlwmP9upWoAnhmHW4ToeOgksmQCr5vWRpCw==" icentral:sha256="6e1ac1b265d3305fc988444af29d572fa7718ef77d86cd08c36c1d5140205496" />
     </item>
   </channel>
 </rss>
